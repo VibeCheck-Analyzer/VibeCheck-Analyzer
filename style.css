@@ -1,0 +1,10 @@
+:root {
+  color-scheme: dark light;
+  --primary-color: #00ffd0;
+  --bg-dark: #0d0d0d;
+  --text-dark: #f4f4f4;
+}
+body { background-color: var(--bg-dark); color: var(--text-dark); font-family: Arial; text-align: center; margin-top: 10vh; } 
+button { background: var(--primary-color); border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: bold; } 
+input { padding: 10px; border-radius: 8px; border: none; margin-right: 10px; } 
+h1 { color: var(--primary-color); } 
